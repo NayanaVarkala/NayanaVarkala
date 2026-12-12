@@ -2,7 +2,7 @@
 
 
 <h3 align="center">
-Python Backend Developer | REST APIs | AWS | PhD Candidate
+Python Backend Developer | REST APIs | AWS | PhD Student
 </h3>
 
 
@@ -43,7 +43,7 @@ My focus includes software development, API integrations, database management, t
 - 🔧 Automation & API Testing
 - 🌱 Currently learning FastAPI, Docker & System Design
 
-🎓 PhD Candidate — Artificial Intelligence, Southwest Baptist University  
+🎓 PhD Student — Artificial Intelligence, Southwest Baptist University  
 
 📍 Chicago, Illinois  
 📧 nayanareddyvarkala@gmail.com
