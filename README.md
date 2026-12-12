@@ -201,8 +201,12 @@ HTML • CSS • JavaScript
 Southwest Baptist University
 
 
-🎓 **Bachelor of Engineering – Computer Science**  
-Mahaveer Institute of Science and Technology
+🎓 **Master of Science, Computer Technology**  
+Eastern Illinois University (Jan 2023 – May 2024)
+
+
+🎓 **Bachelor of Engineering, Computer Science**  
+Mahaveer Institute of Science and Technology (2018 – 2022)
 
 
 ---
