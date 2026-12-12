@@ -2,7 +2,7 @@
 
 
 <h3 align="center">
-Software Developer | Python | Backend Development | REST APIs | AWS
+Python Backend Developer | REST APIs | AWS | PhD Candidate
 </h3>
 
 
@@ -43,8 +43,7 @@ My experience includes software development, API integrations, database manageme
 - 🔧 Automation & API Testing
 - 🌱 Currently learning FastAPI, Docker & System Design
 
-🎓 M.S. Information Technology Project Management  
-🎓 M.S. Computer Technology  
+🎓 PhD Candidate — Artificial Intelligence, Southwest Baptist University  
 
 📍 Chicago, Illinois  
 📧 nayanareddyvarkala@gmail.com
@@ -195,41 +194,11 @@ HTML • CSS • JavaScript
 
 ---
 
-# 💼 Professional Experience
-
-
-## Software Development Experience
-
-**July 2024 – October 2025**
-
-- Developed Python scripts for REST API testing and automation
-- Built regression testing workflows to improve testing efficiency
-- Debugged application issues and improved software reliability
-- Worked with AWS Lambda, EC2, and S3 services
-- Automated data validation using Pandas and NumPy
-
-
-## Software Developer Experience
-
-**May 2020 – December 2022**
-
-- Developed Python backend services and REST APIs
-- Integrated third-party APIs into applications
-- Improved SQL queries and database operations
-- Implemented authentication and authorization features
-- Collaborated using Agile development practices
-
----
-
 # 🎓 Education
 
 
-🎓 **M.S. Information Technology Project Management**  
-Indiana Wesleyan University
-
-
-🎓 **M.S. Computer Technology**  
-Eastern Illinois University
+🎓 **PhD in Artificial Intelligence (in progress)**  
+Southwest Baptist University
 
 
 🎓 **Bachelor of Engineering – Computer Science**  
