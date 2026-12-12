@@ -32,7 +32,7 @@ Building Python-based backend applications, REST APIs, automation tools, and clo
 
 I'm a Software Developer focused on building reliable applications, backend services, REST APIs, and automation solutions using Python and cloud technologies.
 
-My experience includes software development, API integrations, database management, testing automation, data processing, and AWS cloud services.
+My focus includes software development, API integrations, database management, testing automation, data processing, and AWS cloud services.
 
 - 🐍 Python Backend Development
 - ⚡ REST API Development
@@ -178,7 +178,7 @@ Python • Flask • SQLite • HTML • CSS • BeautifulSoup • PyPDF2
 
 ## 🌐 Personal Portfolio Website
 
-Responsive portfolio website showcasing projects, skills, and professional experience.
+Responsive portfolio website showcasing projects and skills.
 
 ### Features
 
