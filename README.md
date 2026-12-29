@@ -1,275 +1,52 @@
-<h1 align="center">Hi 👋, I'm Nayana Reddy Varkala</h1>
+# Hi, I'm Nayana Reddy Varkala
 
+**Python Backend Developer | REST APIs | AWS | PhD Student in Artificial Intelligence**
 
-<h3 align="center">
-Python Backend Developer | REST APIs | AWS | PhD Student
-</h3>
+I build Python backend applications, REST APIs, and automation tools, with a focus on clean architecture and scalable systems. I'm especially interested in AI-powered applications that solve practical problems.
 
+📍 Chicago, Illinois · 🎓 PhD in Artificial Intelligence (in progress), Southwest Baptist University
 
-<p align="center">
-Building Python-based backend applications, REST APIs, automation tools, and cloud solutions with a focus on clean architecture and scalable systems.
-</p>
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/varkala-n-r/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:nayanareddyvarkala@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/NayanaVarkala">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
+[LinkedIn](https://www.linkedin.com/in/varkala-n-r/) · [Portfolio](https://github.com/NayanaVarkala/Protofolio)
 
 ---
 
-# 👩‍💻 About Me
+## What I work with
 
-I'm a Software Developer focused on building reliable applications, backend services, REST APIs, and automation solutions using Python and cloud technologies.
+**Languages:** Python · SQL · JavaScript · HTML · CSS
+**Backend:** Flask · FastAPI · REST APIs
+**Cloud & tools:** AWS (Lambda, EC2, S3) · Docker · Git · GitHub
+**Data:** Pandas · NumPy · Matplotlib · BeautifulSoup
+**Databases:** MySQL · SQLite · PostgreSQL (in progress)
 
-My focus includes software development, API integrations, database management, testing automation, data processing, and AWS cloud services.
+## Featured projects
 
-- 🐍 Python Backend Development
-- ⚡ REST API Development
-- 🌐 Flask Web Applications
-- ☁️ AWS Cloud Services
-- 🗄️ SQL & Database Management
-- 📊 Data Processing with Pandas & NumPy
-- 🔧 Automation & API Testing
-- 🌱 Currently learning FastAPI, Docker & System Design
+### [Smart Text Summarization](https://github.com/NayanaVarkala/Smart-Text-Summarization)
+A full-stack Flask application that summarizes text, URLs, PDFs, and DOCX files using a custom Python TF-IDF summarization engine — no paid AI API required. Includes user accounts, saved summary history, and adjustable summary length.
 
-🎓 PhD Student — Artificial Intelligence, Southwest Baptist University  
+*Python · Flask · SQLite · BeautifulSoup · pypdf · python-docx*
 
-📍 Chicago, Illinois  
-📧 nayanareddyvarkala@gmail.com
+### [Personal Portfolio](https://github.com/NayanaVarkala/Protofolio)
+A responsive portfolio website built from scratch to showcase my projects, skills, and certifications.
 
----
+*HTML · CSS · JavaScript*
 
-# 🚀 Career Interests
+## Currently building & learning
 
-- Backend Development
-- Python Engineering
-- Cloud Computing
-- REST API Development
-- Automation Engineering
-- AI-powered Applications
-- Distributed Systems
+- Building AI-powered APIs with FastAPI
+- Docker and system design
+- Advanced AWS and cloud architecture
+- A planned full-stack e-commerce project with FastAPI and PostgreSQL
 
----
+## Education
 
-# 🛠 Tech Stack
+- **PhD in Artificial Intelligence** (in progress) — Southwest Baptist University
+- **MS, Computer Technology** — Eastern Illinois University (2023–2024)
+- **BE, Computer Science** — Mahaveer Institute of Science and Technology (2018–2022)
 
-## Programming Languages
+## Career interests
 
-<p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-</p>
-
-
-## Backend Frameworks
-
-<p>
-
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-</p>
-
-
-## Libraries & Data Tools
-
-<p>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge"/>
-
-</p>
-
-
-## Cloud Technologies
-
-<p>
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-
-</p>
-
-
-## Databases & Tools
-
-<p>
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-
-</p>
-
-
-## Developer Productivity
-
-<p>
-
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/AI_Assisted_Development-5A67D8?style=for-the-badge"/>
-
-</p>
+Backend development · Python engineering · Cloud computing · REST API development · Automation · AI-powered applications · Distributed systems
 
 ---
 
-# 📂 Featured Projects
-
-
-## 📄 [Smart Text Summarization](https://github.com/NayanaVarkala/Smart-Text-Summarization)
-
-Python Flask application that summarizes content from text, PDFs, DOCX files, and websites.
-
-### Features
-
-- PDF Summarization
-- Website Content Summarization
-- DOCX File Processing
-- SQLite Database Integration
-- Web Scraping
-- AI-powered Text Processing
-
-**Tech Stack**
-
-Python • Flask • SQLite • HTML • CSS • BeautifulSoup • PyPDF2
-
-
----
-
-## 🌐 Personal Portfolio Website
-
-Responsive portfolio website showcasing projects and skills.
-
-### Features
-
-- Responsive UI Design
-- Project Showcase
-- Interactive Components
-- GitHub Integration
-
-**Tech Stack**
-
-HTML • CSS • JavaScript
-
-
----
-
-# 🎓 Education
-
-
-🎓 **PhD in Artificial Intelligence (in progress)**  
-Southwest Baptist University
-
-
-🎓 **Master of Science, Computer Technology**  
-Eastern Illinois University (Jan 2023 – May 2024)
-
-
-🎓 **Bachelor of Engineering, Computer Science**  
-Mahaveer Institute of Science and Technology (2018 – 2022)
-
-
----
-
-# 🌱 Currently Learning
-
-- FastAPI
-- Docker
-- System Design
-- Advanced AWS Services
-- AI Integration with Python
-- Cloud Architecture
-
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=NayanaVarkala&show_icons=true&theme=tokyonight"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NayanaVarkala&theme=tokyonight"/>
-
-</p>
-
-
----
-
-# 👀 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=NayanaVarkala&color=blue"/>
-
-</p>
-
-
----
-
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="mailto:nayanareddyvarkala@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/varkala-n-r/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/NayanaVarkala">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
-
----
-
-<p align="center">
-
-⭐ Thanks for visiting my profile!
-
-</p>
+Thanks for visiting — feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/varkala-n-r/).
